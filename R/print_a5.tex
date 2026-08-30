@@ -1,0 +1,40 @@
+% ==========================================================
+% Định dạng sách A5
+% ==========================================================
+
+% Không để khoảng trắng lớn giữa các đoạn
+\setlength{\parskip}{0pt}
+
+% Thụt đầu dòng kiểu sách
+\setlength{\parindent}{1.2em}
+
+% Giãn dòng gọn, dễ đọc
+\usepackage{setspace}
+\setstretch{1.08}
+
+% Tránh dòng đơn lẻ đầu/cuối trang
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+
+% Khoảng cách tiêu đề gọn hơn
+\usepackage{titlesec}
+
+\titlespacing*{\chapter}
+  {0pt}
+  {-10pt}
+  {16pt}
+
+\titlespacing*{\section}
+  {0pt}
+  {10pt}
+  {5pt}
+
+\titlespacing*{\subsection}
+  {0pt}
+  {8pt}
+  {4pt}
+
+% Không kéo giãn trang theo chiều dọc
+\raggedbottom
+
